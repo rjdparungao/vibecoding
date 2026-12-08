@@ -41,7 +41,7 @@ try {
   <h1>Agentic Coding</h1>
   <p class="sub">From Autocomplete to AI Coding Agents</p>
   <p class="muted" style="margin-top:24px">Joerell, Rafael Joar, and Romeo</p>
-  <aside class="notes">Opening: A practical look at Agentic Coding: what it is, how it differs from vibe coding, how the workflow runs, good habits, staying safe, and a hands-on activity at the end.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Welcome everyone and introduce the presenters (Joerell, Rafael Joar, Romeo).</li><li>Set expectations: this is a practical session on how AI coding agents actually work in day-to-day development.</li><li>Mention there is a hands-on activity at the end where everyone builds their own app idea.</li></ul></aside>
 </section>
 
 <section>
@@ -54,7 +54,7 @@ try {
     <li><span><b>Main takeaway:</b> what changes in your day-to-day role</span></li>
     <li><span><b>Hands-on:</b> create your own app idea using agentic coding</span></li>
   </ol>
-  <aside class="notes">A short walkthrough of how coding agents work, followed by a hands-on session where you build your own app idea.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Walk through the 5 parts quickly (about 30 seconds).</li><li>Emphasize the arc: what agents are, how they differ from vibe coding, how to use them safely, and then trying it live.</li></ul></aside>
 </section>
 
 <!-- ============ 1. WHAT IS AGENTIC CODING & EVOLUTION ============ -->
@@ -80,7 +80,7 @@ try {
       </ul>
     </div>
   </div>
-  <aside class="notes">Agentic coding changes the unit of work you hand to AI, moving from a single line of code to a complete task across the project.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Contrast old AI assist (finishing one line in one file) with coding agents (finishing a whole task across the repo).</li><li>Highlight the biggest shift: agents can run terminal commands and tests, see errors, and fix them on their own.</li><li>Analogy: autocomplete is a smart keyboard; an agent is a junior teammate who can run the build.</li></ul></aside>
 </section>
 
 <section>
@@ -115,7 +115,7 @@ try {
       </ul>
     </div>
   </div>
-  <aside class="notes">Each generation gave AI a bigger role: finishing a line, answering questions in chat, and now handling full tasks with tests.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Step 1 (Autocomplete): fast typing, but blind to the rest of the project.</li><li>Step 2 (Chat): helpful for Q&amp;A, but you do all the copy-pasting and testing.</li><li>Step 3 (Coding Agents): reads multiple files, uses tools, runs commands, and verifies its own work.</li></ul></aside>
 </section>
 
 <!-- ============ 2. AGENTIC VS VIBE CODING ============ -->
@@ -144,7 +144,7 @@ try {
       </ul>
     </div>
   </div>
-  <aside class="notes">Both use the same AI models. The difference is whether you plan the work and test the result.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Both use the exact same AI models. The difference is your workflow.</li><li>Vibe coding is fine for a throwaway prototype, but falls apart when a project grows.</li><li>Agentic coding adds structure: a written plan, small tasks, clean context, and automated checks.</li></ul></aside>
 </section>
 
 <!-- ============ 3. THE LOOP & BEST PRACTICES ============ -->
@@ -169,7 +169,7 @@ try {
       <p>Run tests and code checks, then fix failures until everything passes.</p>
     </div>
   </div>
-  <aside class="notes">The core loop is Gather Context, Plan, Build, and Check & Fix. Do not skip planning or checking.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Walk through the 4 steps in order: Gather Context -> Plan -> Build -> Check &amp; Fix.</li><li>Stress Step 2 (Plan) and Step 4 (Check &amp; Fix): skipping these is the #1 reason AI changes go wrong.</li><li>Mention <code>AGENTS.md</code> as the quick cheat sheet that tells the agent how your repo works.</li></ul></aside>
 </section>
 
 <section>
@@ -193,7 +193,7 @@ try {
       <p>Use separate <code>git worktree</code> folders so multiple agents can work without conflicts.</p>
     </div>
   </div>
-  <aside class="notes">Four habits that pay off right away: plan first, run fast checks, keep context clean, and isolate parallel tasks.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li><b>Plan before editing:</b> review the plan while the agent can only read files.</li><li><b>Fast checks:</b> tests and linters let the agent catch its own bugs without you babysitting.</li><li><b>Clean context:</b> start fresh sessions for new tasks so old chat history does not confuse the model.</li><li><b>Side-by-side tasks:</b> <code>git worktree</code> lets two agents work on separate branches at once.</li></ul></aside>
 </section>
 
 <section>
@@ -217,26 +217,26 @@ try {
       </ul>
     </div>
   </div>
-  <aside class="notes">More autonomy needs clear guardrails: safe limits, automatic security scans, and a human reviewing every change.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>More autonomy means more blast radius if something goes wrong.</li><li>Call out the 3 risks: hidden prompt injections in external files/web pages, over-broad permissions, and fake/unsafe packages.</li><li>Golden rule: keep permissions tight, run automated scans, and always have a human review the diff before merging.</li></ul></aside>
 </section>
 
 <!-- ============ 4. TAKEAWAY ============ -->
 <section class="quote">
   <blockquote class="huge">Shift from typing code<br>to designing systems.</blockquote>
   <p class="sub">Write clear goals, run fast tests, and review every change yourself.</p>
-  <aside class="notes">Key takeaway: the job is moving from typing every line to designing the system, setting clear goals, and reviewing the result.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Pause for a moment on the quote: 'Shift from typing code to designing systems.'</li><li>Reassure the audience: engineers are not being replaced; the skill is shifting toward clear goals, good tests, and careful review.</li></ul></aside>
 </section>
 
 <!-- ============ PART 5: HANDS-ON ============ -->
 <section class="title">
   <p class="kicker">Hands-on</p>
   <h1>Create your own app idea using agentic coding!</h1>
-  <aside class="notes">Hands-on activity: create your own app idea using agentic coding.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Introduce the hands-on challenge: pick any small app idea you want to build.</li><li>Remind everyone to use the 4-step loop: write a quick plan first, let the agent build, then test and refine.</li><li>Walk around and help anyone who gets stuck with setup or prompting.</li></ul></aside>
 </section>
 
 <section class="quote">
   <blockquote class="huge">Thank you for listening!</blockquote>
-  <aside class="notes">Closing slide: thank the audience and open the floor for questions.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Thank everyone for listening and participating.</li><li>Open the floor for Q&amp;A and share any follow-up links or contacts.</li></ul></aside>
 </section>
 
 <section class="sources">
@@ -259,7 +259,7 @@ try {
     <li>git worktree docs - git-scm.com/docs/git-worktree</li>
     <li>/deslop - rohitg00/pro-workflow, fumiya-kume/claude-code - Cursor command</li>
   </ul>
-  <aside class="notes">Leave this up during Q&amp;A. If someone challenges a number: METR for productivity, Astra and Keybrum for security, Google's SDLC paper for the framing, OpenCode &amp; Antigravity docs for the mechanics.</aside>
+  <aside class="notes"><b>Key points to remember:</b><ul><li>Leave this slide up during Q&amp;A for anyone who wants to read further.</li><li>Key references to point to if asked: Anthropic best practices, Google SDLC paper, Thoughtworks, and OpenCode / Antigravity docs.</li></ul></aside>
 </section>
 
 </div>
