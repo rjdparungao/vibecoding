@@ -454,6 +454,54 @@ svg .t2 { font-size: 21px; fill: var(--muted); }
 .avp-card strong { font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1.15; color: var(--fg); }
 .avp-tags { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: 0.03em; line-height: 1.4; }
 
+/* AVP entrance stagger */
+body.avp-open .avp-header { animation: avp-rise .45s cubic-bezier(.2,.7,.2,1) both; }
+body.avp-open .avp-card { animation: avp-card-in .5s cubic-bezier(.2,.7,.2,1) both; }
+body.avp-open .avp-card:nth-child(1) { animation-delay: .05s; }
+body.avp-open .avp-card:nth-child(2) { animation-delay: .11s; }
+body.avp-open .avp-card:nth-child(3) { animation-delay: .17s; }
+body.avp-open .avp-card:nth-child(4) { animation-delay: .23s; }
+body.avp-open .avp-card:nth-child(5) { animation-delay: .29s; }
+body.avp-open .avp-card:nth-child(6) { animation-delay: .35s; }
+body.avp-open .avp-card:nth-child(7) { animation-delay: .41s; }
+body.avp-open .avp-card:nth-child(8) { animation-delay: .47s; }
+@keyframes avp-rise { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@keyframes avp-card-in { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: none; } }
+
+.avp-card:hover .avp-icon { transform: scale(1.07); transition: transform .2s cubic-bezier(.2,.7,.2,1); }
+
+/* AVP living icon animations */
+body.avp-open .ic-shift .ic-ring { transform-origin: 24px 24px; animation: avp-spin 16s linear infinite; }
+body.avp-open .ic-shift .ic-bolt { transform-origin: 24px 24px; animation: avp-bolt 2.4s ease-in-out infinite; }
+@keyframes avp-spin { to { transform: rotate(360deg); } }
+@keyframes avp-bolt { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.08); opacity: .82; } }
+
+body.avp-open .ic-evo .ic-bar { transform-box: fill-box; transform-origin: bottom center; animation: avp-bar 2.6s ease-in-out infinite; }
+body.avp-open .ic-evo .b2 { animation-delay: .25s; }
+body.avp-open .ic-evo .b3 { animation-delay: .5s; }
+@keyframes avp-bar { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.76); } }
+
+body.avp-open .ic-scale .ic-beam { transform-origin: 24px 16px; animation: avp-tilt 3.4s ease-in-out infinite; }
+@keyframes avp-tilt { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+
+body.avp-open .ic-loop .ic-orbit { transform-origin: 24px 24px; animation: avp-spin 6s linear infinite; }
+body.avp-open .ic-loop .ic-core { transform-origin: 24px 24px; animation: avp-pulse 2s ease-in-out infinite; }
+@keyframes avp-pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: .65; } }
+
+body.avp-open .ic-git .ic-node { transform-box: fill-box; transform-origin: center; animation: avp-pulse 2.4s ease-in-out infinite; }
+body.avp-open .ic-git .n2 { animation-delay: .5s; }
+body.avp-open .ic-git .n3 { animation-delay: 1s; }
+
+body.avp-open .ic-shield { animation: avp-float 3s ease-in-out infinite; }
+body.avp-open .ic-shield .ic-check { stroke-dasharray: 24; animation: avp-check 2.8s ease-in-out infinite; }
+@keyframes avp-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes avp-check { 0%, 15% { stroke-dashoffset: 24; } 45%, 100% { stroke-dashoffset: 0; } }
+
+body.avp-open .ic-gauge .ic-needle { transform-origin: 24px 35px; animation: avp-needle 2.8s ease-in-out infinite; }
+@keyframes avp-needle { 0%, 100% { transform: rotate(-28deg); } 50% { transform: rotate(18deg); } }
+
+body.avp-open .ic-term .ic-cursor { animation: blink 1s steps(1) infinite; }
+
 @media (prefers-reduced-motion: reduce) {
   .reveal .slides section { transition: none !important; }
   *, *::before, *::after { animation-duration: 0s !important; animation-delay: 0s !important; transition-duration: 0s !important; }
